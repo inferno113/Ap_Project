@@ -1,0 +1,418 @@
+
+*{
+    margin: 0%;
+    padding: 0%;
+    
+
+}
+
+.navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 20px;
+    justify-content: space-between;
+    
+    color: black;
+    
+    z-index: 2;
+    position: sticky;
+    top: 0;
+    background-color: rgba(255, 255, 255, 0.388);
+    background: linear-gradient(to bottom , white,rgba(255, 255, 255, 0));
+    
+}
+
+.logo img{
+    width: 100px ;
+    opacity: 0.8;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    
+}
+
+.nav a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    transition:  all ease-out 0.5s;
+
+}
+
+.nav a:hover{
+    transform: scale(1.3);
+}
+
+
+
+.account{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.account a{
+    color: #293241;
+}
+.bell{
+    color: #ed5833;
+}
+
+
+
+
+
+.main{
+    display: flex;
+    height: 300px;
+    padding: 50px 50px; 
+    background-image: url(academicmain.png);
+    background-size: cover;
+	background-attachment: scroll;
+	background-position: right;
+	background-repeat: no-repeat;
+    
+    
+}
+.assist{
+    padding-top: 100px;
+    font-size: 50px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+    font-weight: 600;
+    color: #e8522c;
+}
+.help{
+    padding-left: 50px;
+    font-size: 50px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 600;
+    color: #293241;
+}
+
+
+
+
+.dep{
+    padding: 50px 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.dep h2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 40px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+    font-weight: 500;
+    color: #293241;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+.branch{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 400px;
+    height: 100px;
+    border: 1px solid rgb(207, 207, 207);
+
+    font-size: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 600;
+    color: #293241;
+
+    border-radius: 20px;
+
+    transition: all ease-in-out 0.5s;
+}
+
+.branch:hover{
+    transform: scale(1.1);
+    box-shadow: 1px 5px 10px rgb(183, 183, 183);
+    background-color: rgb(233, 233, 233);
+}
+
+
+
+.other p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    font-size: 40px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 600;
+}
+
+.visit{
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 100px;
+}
+
+.extra{
+    width: 20%;
+    height: auto;
+    transition: all ease-in-out 0.5s;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 10px;
+
+    border: 1px solid rgb(199, 199, 199);
+}
+
+.extra:hover{
+    box-shadow: 1px 5px 10px rgb(210, 210, 210);
+}
+
+.extra_img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    overflow:hidden;
+}
+
+.extra_title{
+    height: 100px;
+    margin-top: 20px;
+    font-size: 22px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 35px;
+    
+}
+
+
+
+.extra img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+
+
+
+/* News Slider Styles */
+
+.news{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.newsimg{
+    width: 50%;
+    height: auto;
+}
+
+.newsimg img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+.news-slider {
+    /* padding: 20px;  */
+    width: 50%;
+}
+
+.navarrow{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.news-slider p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #293241;
+    font-weight: 600;
+    
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden; /* Hide overflow for slider */
+}
+
+.slider {
+    display: flex;
+    width: 100%;
+}
+
+.slide {
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 5px;
+    text-align: center;
+    transition: transform 0.5s ease;
+}
+
+.slide img {
+    width: 100%;
+    max-width: 500px;
+    height: 400px;
+    margin: 20px auto;
+    /* border-radius: 20px; */
+    /* box-shadow: 1px 1px 20px #293241; */
+
+}
+
+.slide-content {
+    padding-bottom: 10px;
+}
+
+.slide-content h3 {
+    margin: 0px;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #293241;
+    font-weight: 600;
+}
+
+.slide-content p {
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #293241;
+    font-weight: 600;
+    
+}
+
+.slide-content a {
+    
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ee6c4d;
+    font-weight: 600;
+}
+
+.controls {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.controls button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.controls button:hover {
+    background-color: #0056b3;
+}
+
+.prev {
+    background-color: white;
+    border-radius: 50%;
+    border-color: black;
+    border: none;
+    box-shadow: 1px 1px 10px;
+    color: rgb(61, 61, 61);
+}
+
+.next {
+    background-color: white;
+    border-radius: 50%;
+    border-color: black;
+    border: none;
+    box-shadow: 1px 1px 10px;
+    color: rgb(61, 61, 61);
+}
+
+
+
+.footer{
+    padding: 50px 100px;
+    background-color: #000000;
+}
+
+.footinfo{
+    display: flex;
+    justify-content: space-around;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+    font-size: 18px;
+    font-weight: 500;
+    color: #ee6c4d;
+    padding: 20px 20px;
+
+
+}
+.footinfo a{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+    text-decoration: none;
+}
+.follow{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 18px;
+
+}
+.notif{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.copyright{
+    display: flex;
+    justify-content: space-around;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #e0fbfc;
+    font-weight: 500;
+    font-size: 16px;
+    padding-top: 20px;
+}
